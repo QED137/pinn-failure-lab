@@ -1,0 +1,9 @@
+{
+ "lab": 2,
+ "beta": 40.0,
+ "vanilla": 0.623715341091156,
+ "curriculum": 0.02544681541621685,
+ "vanilla_residual_loss": 0.0002997054543811828,
+ "curriculum_residual_loss": 8.22488891571993e-06,
+ "norm_ratio_vanilla": 0.0641871765255928
+}

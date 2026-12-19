@@ -1,0 +1,24 @@
+[project]
+name = "pinnlab"
+version = "0.1.0"
+description = "Runnable labs that reproduce, diagnose and fix common PINN failure modes"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+dependencies = [
+    "torch>=2.0",
+    "numpy>=1.24",
+    "matplotlib>=3.7",
+    "requests>=2.32.5",
+]
+keywords = ["physics-informed neural networks", "PINN", "scientific machine learning", "pytorch"]
+
+[project.optional-dependencies]
+dev = ["pytest", "jupytext"]
+
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["pinnlab*"]
